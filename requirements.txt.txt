@@ -1,0 +1,4 @@
+requests
+winshell
+pypiwin32
+Pillow
